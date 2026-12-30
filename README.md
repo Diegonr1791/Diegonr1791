@@ -11,6 +11,7 @@ Vivo en Córdoba, Argentina, y estoy abierto a trabajo remoto.
   - [PHR-Back](https://github.com/Diegonr1791/PHR-Back): API en Python con FastAPI y PostgreSQL.
   - [PHR-Front](https://github.com/Diegonr1791/PHR-Front): web en React 19 y TypeScript.
   - **AI Engineering**: LLMs, RAG, IA agéntica y agentes.
+- **[Nordico SGS](https://github.com/Diegonr1791/nordico-sgs)**, un sistema de gestión de stock y costos para un comercio de reventa: costeo por promedio ponderado en pesos y dólares, trazabilidad de cada movimiento y precios sugeridos por margen. API en Python (FastAPI) y web en React y TypeScript.
 
 ## Stack
 
