@@ -1,9 +1,9 @@
 # Hola, soy Diego Rodríguez
 
-**Full Stack Developer en transición a AI Engineer.** Python, FastAPI y React, con 4+ años construyendo productos web y mobile.
+**Fullstack Developer con foco en IA.** Python, FastAPI y React, con 4+ años construyendo productos web y mobile.
 Vivo en Córdoba, Argentina, y estoy abierto a trabajo remoto.
 
-*Full Stack Developer moving into AI Engineering. Python, FastAPI and React. Based in Córdoba, Argentina. Open to remote roles.*
+*Fullstack Developer focused on AI. Python, FastAPI and React. Based in Córdoba, Argentina. Open to remote roles.*
 
 ## En qué estoy trabajando
 
