@@ -41,4 +41,4 @@ Vivo en Córdoba, Argentina, y estoy abierto a trabajo remoto.
 
 - Portafolio: [COMPLETAR: link del portafolio]
 - LinkedIn: [linkedin.com/in/diego-rodriguez1791](https://linkedin.com/in/diego-rodriguez1791)
-- Email: diegonr1791@gmail.com
+- Email: diegonr.dev@gmail.com
