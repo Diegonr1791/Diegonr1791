@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hola, soy Diego Rodríguez
 
-<!--
-**Diegonr1791/Diegonr1791** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full Stack Developer en transición a AI Engineer.** Python, FastAPI y React, con 3+ años construyendo productos web y mobile.
+Vivo en Córdoba, Argentina, y estoy abierto a trabajo remoto.
 
-Here are some ideas to get you started:
+*Full Stack Developer moving into AI Engineering. Python, FastAPI and React. Based in Córdoba, Argentina. Open to remote roles.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## En qué estoy trabajando
+
+- **PHR**, un sistema de historia clínica personal que lee informes de laboratorio con IA (Gemini) y deja que la persona los revise antes de guardarlos. La IA solo transcribe; interpretar y controlar los valores es código común, testeable.
+  - [PHR-Back](https://github.com/Diegonr1791/PHR-Back): API en Python con FastAPI y PostgreSQL.
+  - [PHR-Front](https://github.com/Diegonr1791/PHR-Front): web en React 19 y TypeScript.
+- **Estudiando AI Engineering**: LLMs, RAG, IA agéntica y agentes.
+
+## Stack
+
+**Python** (lo que más uso hoy)
+- FastAPI, Uvicorn, SQLAlchemy 2 (async), asyncpg, Alembic
+- Pydantic y pydantic-settings, httpx, pypdf
+- Auth: bcrypt, PyJWT, Google Sign-In (google-auth)
+- Almacenamiento: boto3 sobre Cloudflare R2 (API compatible con S3)
+- Calidad: pytest, pytest-asyncio, Ruff, mypy en modo estricto, uv
+
+**IA**
+- API de Gemini con respuestas JSON de esquema fijo, lectura de PDF y controles automáticos
+- En estudio: LLMs, RAG, agentes e IA agéntica
+
+**Frontend y mobile**
+- React, React Native, Expo, Next.js, TypeScript, Redux, Tailwind CSS
+- Vite, TanStack Query, Vitest, Testing Library
+
+**Backend con Node**
+- Node.js, Nest.js, REST, Swagger
+
+**Datos, infraestructura y herramientas**
+- PostgreSQL, Firebase
+- Docker, GitHub Actions, Render, Cloudflare Workers
+- Git, GitHub, Jira, Scrum, Kanban
+
+## Contacto
+
+- Portafolio: [COMPLETAR: link del portafolio]
+- LinkedIn: [linkedin.com/in/diego-rodriguez1791](https://linkedin.com/in/diego-rodriguez1791)
+- Email: diegonr1791@gmail.com
