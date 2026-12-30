@@ -5,6 +5,8 @@ Vivo en Córdoba, Argentina, y estoy abierto a trabajo remoto.
 
 *Fullstack Developer focused on AI. Python, FastAPI and React. Based in Córdoba, Argentina. Open to remote roles.*
 
+**[Ver mi portafolio](https://portfolio.diegonr1791.workers.dev)** | [LinkedIn](https://linkedin.com/in/diego-rodriguez1791)
+
 ## En qué estoy trabajando
 
 - **PHR**, un sistema de historia clínica personal que lee informes de laboratorio con IA (Gemini) y deja que la persona los revise antes de guardarlos. La IA solo transcribe; interpretar y controlar los valores es código común, testeable.
