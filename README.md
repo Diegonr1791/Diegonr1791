@@ -9,7 +9,11 @@ Vivo en Córdoba, Argentina, y estoy abierto a trabajo remoto.
 
 ## En qué estoy trabajando
 
-- **PHR**, un sistema de historia clínica personal que lee informes de laboratorio con IA (Gemini) y deja que la persona los revise antes de guardarlos. La IA solo transcribe; interpretar y controlar los valores es código común, testeable.
+- **PHR**, un sistema de historia clínica personal con un pipeline de IA que convierte informes de laboratorio, en PDF o foto, en datos estructurados y comparables en el tiempo.
+  - **Extrae**: Gemini procesa el documento, separa cada resultado en nombre, valor, unidad y referencia, y devuelve un JSON validado contra un esquema fijo.
+  - **Transforma**: el backend convierte los textos en números, normaliza unidades y rangos, y asocia cada análisis con un catálogo propio.
+  - **Valida**: contrasta los valores con el texto del PDF y marca faltantes, duplicados y datos ambiguos.
+  - **Devuelve**: resultados listos para revisar junto al original. Lo que la persona confirma alimenta los gráficos de evolución.
   - [PHR-Back](https://github.com/Diegonr1791/PHR-Back): API en Python con FastAPI y PostgreSQL.
   - [PHR-Front](https://github.com/Diegonr1791/PHR-Front): web en React 19 y TypeScript.
   - **AI Engineering**: LLMs, RAG, IA agéntica y agentes.
@@ -25,7 +29,8 @@ Vivo en Córdoba, Argentina, y estoy abierto a trabajo remoto.
 - Calidad: Ruff, mypy en modo estricto, uv
 
 **IA**
-- APIs de IA con respuestas JSON de esquema fijo, lectura de PDF y controles automáticos
+- APIs de IA con salidas estructuradas (JSON de esquema fijo)
+- Pipelines de documentos: extracción, normalización y validación de datos, con revisión humana
 - LLMs, RAG, agentes e IA agéntica
 
 **Testing**
