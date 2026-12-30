@@ -10,7 +10,7 @@ Vivo en Córdoba, Argentina, y estoy abierto a trabajo remoto.
 - **PHR**, un sistema de historia clínica personal que lee informes de laboratorio con IA (Gemini) y deja que la persona los revise antes de guardarlos. La IA solo transcribe; interpretar y controlar los valores es código común, testeable.
   - [PHR-Back](https://github.com/Diegonr1791/PHR-Back): API en Python con FastAPI y PostgreSQL.
   - [PHR-Front](https://github.com/Diegonr1791/PHR-Front): web en React 19 y TypeScript.
-- **Estudiando AI Engineering**: LLMs, RAG, IA agéntica y agentes.
+  - **AI Engineering**: LLMs, RAG, IA agéntica y agentes.
 
 ## Stack
 
@@ -23,7 +23,7 @@ Vivo en Córdoba, Argentina, y estoy abierto a trabajo remoto.
 
 **IA**
 - API de Gemini con respuestas JSON de esquema fijo, lectura de PDF y controles automáticos
-- En estudio: LLMs, RAG, agentes e IA agéntica
+- LLMs, RAG, agentes e IA agéntica
 
 **Frontend y mobile**
 - React, React Native, Expo, Next.js, TypeScript, Redux, Tailwind CSS
