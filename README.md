@@ -1,6 +1,6 @@
 # Hola, soy Diego Rodríguez
 
-**Full Stack Developer en transición a AI Engineer.** Python, FastAPI y React, con 3+ años construyendo productos web y mobile.
+**Full Stack Developer en transición a AI Engineer.** Python, FastAPI y React, con 4+ años construyendo productos web y mobile.
 Vivo en Córdoba, Argentina, y estoy abierto a trabajo remoto.
 
 *Full Stack Developer moving into AI Engineering. Python, FastAPI and React. Based in Córdoba, Argentina. Open to remote roles.*
@@ -20,22 +20,32 @@ Vivo en Córdoba, Argentina, y estoy abierto a trabajo remoto.
 - Pydantic y pydantic-settings, httpx, pypdf
 - Auth: bcrypt, PyJWT, Google Sign-In (google-auth)
 - Almacenamiento: boto3 sobre Cloudflare R2 (API compatible con S3)
-- Calidad: pytest, pytest-asyncio, Ruff, mypy en modo estricto, uv
+- Calidad: Ruff, mypy en modo estricto, uv
 
 **IA**
 - API de Gemini con respuestas JSON de esquema fijo, lectura de PDF y controles automáticos
 - LLMs, RAG, agentes e IA agéntica
 
+**Testing**
+- Python: pytest, pytest-asyncio
+- Frontend: Jest, Vitest, Testing Library
+- Calidad de código: SonarQube
+
+**CI/CD**
+- GitHub Actions: integración continua en mis proyectos
+- Despliegue automático a Render y Cloudflare Workers cuando la CI está en verde, con ramas develop (pruebas) y main (producción)
+- Smoke test después de cada despliegue, backups nocturnos y prueba mensual de restauración
+- Docker
+
 **Frontend y mobile**
 - React, React Native, Expo, Next.js, TypeScript, Redux, Tailwind CSS
-- Vite, TanStack Query, Vitest, Testing Library
+- Vite, TanStack Query
 
 **Backend con Node**
 - Node.js, Nest.js, REST, Swagger
 
-**Datos, infraestructura y herramientas**
+**Datos y herramientas**
 - PostgreSQL, Firebase
-- Docker, GitHub Actions, Render, Cloudflare Workers
 - Git, GitHub, Jira, Scrum, Kanban
 
 ## Contacto
