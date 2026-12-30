@@ -23,7 +23,7 @@ Vivo en Córdoba, Argentina, y estoy abierto a trabajo remoto.
 - Calidad: Ruff, mypy en modo estricto, uv
 
 **IA**
-- API de Gemini con respuestas JSON de esquema fijo, lectura de PDF y controles automáticos
+- APIs de IA con respuestas JSON de esquema fijo, lectura de PDF y controles automáticos
 - LLMs, RAG, agentes e IA agéntica
 
 **Testing**
@@ -41,8 +41,9 @@ Vivo en Córdoba, Argentina, y estoy abierto a trabajo remoto.
 - React, React Native, Expo, Next.js, TypeScript, Redux, Tailwind CSS
 - Vite, TanStack Query
 
-**Backend con Node**
+**Backend con Node y .NET**
 - Node.js, Nest.js, REST, Swagger
+- .NET, Razor
 
 **Datos y herramientas**
 - PostgreSQL, Firebase
